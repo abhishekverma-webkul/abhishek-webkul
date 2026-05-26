@@ -1,4 +1,4 @@
-# Hi 👋, I'm Dripar
+# Hi 👋, I'm Abhishek
 
 **Dynamic GitHub Profile README** | Auto-updated with live stats
 

@@ -2,7 +2,7 @@
 
 ## ⚡ Quick Start (30 seconds)
 
-1. **Verify your repository name is `Dripar/Dripar`**
+1. **Verify your repository name is `abhishek-webkul`**
    - Go to https://github.com/settings/profile
    - Your profile README uses a repo with your username
 
@@ -63,7 +63,7 @@ Run manually to see detailed logs:
 ```bash
 # Locally (requires GITHUB_TOKEN environment variable)
 export GITHUB_TOKEN="your_token_here"
-export GITHUB_REPOSITORY="Dripar/Dripar"
+export GITHUB_REPOSITORY="abhishek-webkul"
 python update_readme.py
 ```
 
